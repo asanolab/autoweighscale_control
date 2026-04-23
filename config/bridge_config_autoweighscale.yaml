@@ -1,0 +1,22 @@
+config:
+  Subscribers:
+    - topic_name: 'write/in_operation'
+      topic_type: 'Bool'
+      plc_dev:    'M1'
+    - topic_name: 'write/bucket_open'
+      topic_type: 'Bool'
+      plc_dev:    'M2'
+    # setting
+
+  Publishers:
+    - topic_name: 'read/in_operation'
+      topic_type: 'Bool'
+      plc_dev:    'M1'
+    # sensor
+    - topic_name: 'read/current_weight_raw'
+      topic_type: 'UInt16'
+      plc_dev:    'D1'
+    - topic_name: 'read/target_weight_raw'
+      topic_type: 'UInt16'
+      plc_dev:    'D2'
+    # setting

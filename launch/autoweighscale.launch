@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<launch>
+  <!-- ros_bridge node -->
+  <include file="$(find autoweighscale_control)/launch/plc_ros_bridge_autoweighscale.launch" />
+
+  <!-- operator node -->
+  <node name="autoweighscale_operator" pkg="autoweighscale_control" type="autoweighscale_operator_ros_node.py" output="screen">
+  </node>
+</launch>

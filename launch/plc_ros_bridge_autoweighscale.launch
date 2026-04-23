@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<launch>
+  <group ns="autoweighscale">
+    <include file="$(find plc_ros_bridge)/launch/plc_ros_bridge.launch">
+      <arg name="pub_rate"    value="10"/>
+      <arg name="config_file" value="$(find autoweighscale_control)/config/bridge_config_autoweighscale.yaml"/>
+      <arg name="ip"          value="192.168.0.15"/>
+      <arg name="plc_maker"   value="Mitsubishi"/>
+    </include>
+  </group>
+</launch>
